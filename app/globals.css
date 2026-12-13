@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * THEMES. Colours are "R G B" channels so Tailwind opacity works (bg-primary/20).
+ * :root = white theme (default). .dark = dark theme (toggle in the nav / sidebar).
+ */
+@layer base {
+  :root {
+    color-scheme: light;
+    /* app */
+    --bg: 246 247 250;          --bg-2: 238 241 245;
+    --surface: 255 255 255;     --surface-2: 243 245 249;   --surface-3: 233 237 243;
+    --border: 223 228 236;      --border-strong: 196 204 217;
+    --fg: 11 15 26;             --fg-muted: 75 85 99;       --fg-subtle: 128 138 156;
+    --primary: 54 81 212;       --primary-2: 79 104 232;    --primary-soft: 227 232 251;  --primary-glow: 54 81 212;
+    --ok: 22 133 72;            --ok-bg: 228 245 234;
+    --bad: 214 48 49;           --bad-bg: 253 232 232;
+    --warn: 176 110 12;         --warn-bg: 253 242 218;
+    --info: 109 61 214;         --info-bg: 239 232 253;
+    /* brand / landing */
+    --lt-bg: 238 241 245;       --lt-panel: 247 248 250;    --lt-card: 255 255 255;
+    --lt-ink: 11 15 26;         --lt-edge: 11 15 26;        --lt-muted: 75 85 99;     --lt-subtle: 138 148 166;
+    --lt-line: 221 226 234;
+    --lt-blue: 54 81 212;       --lt-bluehover: 44 68 184;  --lt-bluesoft: 227 232 251;
+    --lt-lime: 157 203 59;      --lt-limesoft: 230 244 199; --lt-limeink: 63 95 18;   --lt-limeedge: 141 184 58;
+    --lt-red: 229 72 77;        --lt-redsoft: 253 228 228;
+    /* effects */
+    --sh-card: 0 1px 2px rgba(16, 24, 40, 0.05), 0 10px 30px -14px rgba(16, 24, 40, 0.16);
+    --sh-glow: 0 8px 22px -8px rgba(54, 81, 212, 0.55);
+    --sh-hard: 3px 3px 0 0 #0B0F1A;
+    --sh-hard-md: 5px 5px 0 0 #0B0F1A;
+    --sh-hard-lg: 8px 8px 0 0 #0B0F1A;
+    --brand-gradient: linear-gradient(100deg, #3651D4 0%, #4F68E8 100%);
+    --grid-line: rgba(11, 15, 26, 0.05);
+    /* illustrations */
+    --ill-paper: #FFFFFF;  --ill-ink: #0B0F1A;   --ill-edge: #0B0F1A;  --ill-shadow: #0B0F1A;  --ill-line: #0B0F1A;
+    --ill-bar: #D9DEE8;    --ill-bar-2: #E8ECF3; --ill-grid: #C9D0DC;  --ill-deco: #C9D0DC;
+    --ill-blue: #3651D4;   --ill-blue-soft: #E3E8FB;
+    --ill-lime: #9DCB3B;   --ill-lime-soft: #E6F4C7; --ill-lime-ink: #3F5F12;
+    --ill-red: #E5484D;    --ill-red-soft: #FDE4E4;  --ill-muted: #5B6475; --ill-ok: #4E8A12; --ill-on-accent: #FFFFFF;
+  }
+
+  .dark {
+    color-scheme: dark;
+    /* app: near-black with an emerald + gold accent */
+    --bg: 9 11 10;              --bg-2: 13 16 14;
+    --surface: 19 23 21;        --surface-2: 26 31 28;      --surface-3: 34 40 36;
+    --border: 36 43 39;         --border-strong: 54 64 58;
+    --fg: 236 240 237;          --fg-muted: 163 173 167;    --fg-subtle: 107 117 111;
+    --primary: 79 191 138;      --primary-2: 226 176 74;    --primary-soft: 19 40 31;     --primary-glow: 63 175 122;
+    --ok: 95 212 154;           --ok-bg: 15 42 30;
+    --bad: 248 113 113;         --bad-bg: 45 20 22;
+    --warn: 226 176 74;         --warn-bg: 42 34 16;
+    --info: 196 165 255;        --info-bg: 34 26 51;
+    --lt-bg: 9 11 10;           --lt-panel: 12 15 13;       --lt-card: 19 23 21;
+    --lt-ink: 236 240 237;      --lt-edge: 46 55 50;        --lt-muted: 163 173 167;  --lt-subtle: 107 117 111;
+    --lt-line: 34 40 36;
+    --lt-blue: 79 191 138;      --lt-bluehover: 99 207 156; --lt-bluesoft: 19 40 31;
+    --lt-lime: 226 176 74;      --lt-limesoft: 31 27 16;    --lt-limeink: 240 199 102; --lt-limeedge: 92 78 40;
+    --lt-red: 248 113 113;      --lt-redsoft: 45 20 22;
+    --sh-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 20px 50px -20px rgba(0, 0, 0, 0.7);
+    --sh-glow: 0 0 0 1px rgba(79, 191, 138, 0.35), 0 10px 36px -10px rgba(79, 191, 138, 0.5);
+    --sh-hard: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 8px 24px -10px rgba(0, 0, 0, 0.8);
+    --sh-hard-md: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 16px 40px -16px rgba(0, 0, 0, 0.85);
+    --sh-hard-lg: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 24px 60px -20px rgba(0, 0, 0, 0.9), 0 0 50px -20px rgba(79, 191, 138, 0.35);
+    --brand-gradient: linear-gradient(100deg, #4FBF8A 0%, #8CC46A 55%, #E2B04A 100%);
+    --grid-line: rgba(255, 255, 255, 0.04);
+    --ill-paper: #171C19;  --ill-ink: #ECEFEC;   --ill-edge: #3A4640;  --ill-shadow: #050706;  --ill-line: #C9A24A;
+    --ill-bar: #333B37;    --ill-bar-2: #262D29; --ill-grid: #222A26;  --ill-deco: #2E3833;
+    --ill-blue: #4FBF8A;   --ill-blue-soft: #16301F;
+    --ill-lime: #E2B04A;   --ill-lime-soft: #2A2312; --ill-lime-ink: #F0C766;
+    --ill-red: #F87171;    --ill-red-soft: #2D1416;  --ill-muted: #8B958F; --ill-ok: #5FD49A; --ill-on-accent: #0B0F0D;
+  }
+
+  html {
+    background: rgb(var(--bg));
+    color: rgb(var(--fg));
+    -webkit-font-smoothing: antialiased;
+  }
+  /* smooth colour change when toggling */
+  html.theme-transition, html.theme-transition * {
+    transition: background-color 0.35s ease, border-color 0.35s ease, color 0.2s ease, fill 0.35s ease, stroke 0.35s ease !important;
+  }
+  ::selection {
+    background: rgb(var(--primary));
+    color: rgb(var(--surface));
+  }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: rgb(var(--border-strong)); border-radius: 10px; border: 2px solid rgb(var(--bg)); }
+  ::-webkit-scrollbar-track { background: transparent; }
+
+  /* Illustration pieces that only appear in the dark theme (glow rings, sparks) */
+  .ill-dark-only { display: none; }
+  .dark .ill-dark-only { display: inline; }
+}
+
+@layer components {
+  /* Numbers line up in columns */
+  .num {
+    font-family: var(--font-geist-mono), ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  .text-gradient {
+    @apply bg-brand-gradient bg-clip-text text-transparent;
+  }
+  /* Faint grid behind sections */
+  .grid-bg {
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 0%, black 30%, transparent 75%);
+  }
+  .glass {
+    @apply border border-border/70 bg-surface/80 backdrop-blur-xl;
+  }
+  .card {
+    @apply rounded-lg border border-border bg-surface/90 shadow-card;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[12px] bg-brand-gradient px-4 py-2 text-sm font-semibold text-white shadow-glow transition-all hover:-translate-y-px hover:brightness-110 active:translate-y-0 disabled:opacity-40 disabled:hover:translate-y-0;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-[12px] border border-border-strong bg-surface/70 px-4 py-2 text-sm font-semibold text-fg transition-colors hover:border-primary/60 hover:bg-surface-2 disabled:opacity-40;
+  }
+  .field {
+    @apply w-full rounded-[9px] border border-border bg-bg-2 px-3 py-1.5 text-sm text-fg outline-none transition placeholder:text-fg-subtle focus:border-primary focus:ring-2 focus:ring-primary/20;
+  }
+  .label {
+    @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.1em] text-fg-subtle;
+  }
+  /* ----- Brand components (landing page) ----- */
+  .lbtn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border-2 border-lt-edge bg-lt-blue px-4 py-2 text-sm font-semibold text-white shadow-hard transition-all hover:-translate-x-px hover:-translate-y-px hover:bg-lt-bluehover hover:shadow-hard-md active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+    @apply dark:rounded-[12px] dark:border-transparent dark:bg-brand-gradient dark:shadow-glow dark:hover:brightness-110;
+  }
+  .lbtn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border-2 border-lt-line bg-lt-card px-4 py-2 text-sm font-semibold text-lt-ink transition-colors hover:border-lt-edge;
+    @apply dark:rounded-[12px] dark:border dark:border-lt-edge dark:bg-transparent dark:hover:border-lt-blue/60;
+  }
+  .lpill {
+    @apply inline-flex items-center gap-2 rounded-full border-[1.5px] border-lt-limeedge bg-lt-limesoft px-3.5 py-1.5 text-xs font-semibold text-lt-limeink;
+    @apply dark:border dark:border-lt-edge dark:bg-lt-card/80 dark:text-lt-ink;
+  }
+  .lcard {
+    @apply rounded-2xl border-2 border-lt-edge bg-lt-card shadow-hard-md transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-hard-lg;
+    @apply dark:border dark:hover:border-lt-blue/40;
+  }
+  .lgrid {
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary-soft/60 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-primary;
+  }
+  /* Headline highlights: underlined in white theme, coloured text in dark theme */
+  .hl-blue { @apply underline decoration-lt-blue decoration-[5px] underline-offset-[12px] dark:text-lt-blue dark:no-underline; }
+  .hl-lime { @apply underline decoration-lt-lime decoration-[5px] underline-offset-[12px] dark:text-lt-blue dark:no-underline; }
+  .hl-plain { @apply dark:text-lt-ink; }
+  .hl-gold { @apply dark:text-lt-lime; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Illustration animations (components/illustrations) ---------- */
+@layer utilities {
+  .ill-float, .ill-float-slow, .ill-swing, .ill-swing-slow, .ill-pop, .ill-fly, .ill-bob, .ill-pulse, .ill-draw-in {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ill-float { animation: ill-float 6s ease-in-out infinite; }
+  .ill-float-slow { animation: ill-float 8s ease-in-out -2s infinite; }
+  .ill-swing { animation: ill-swing 5s ease-in-out infinite; transform-origin: left center; }
+  .ill-swing-slow { animation: ill-swing 7s ease-in-out -1s infinite; transform-origin: right center; }
+  .ill-pop { animation: ill-pop 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+  .ill-fly { animation: ill-fly 4.5s ease-in-out infinite; }
+  .ill-bob { animation: ill-bob 1.8s ease-in-out infinite; }
+  .ill-pulse { animation: ill-pulse 2.4s ease-in-out infinite; }
+  .ill-draw-in { animation: ill-pop 0.8s ease-out 0.6s both; }
+  .ill-scan { animation: ill-scan 2.8s ease-in-out infinite; }
+}
+@keyframes ill-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@keyframes ill-swing { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-4deg); } }
+@keyframes ill-pop { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+@keyframes ill-fly { 0%, 100% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(6px, 6px) rotate(3deg); } }
+@keyframes ill-bob { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(3px); } }
+@keyframes ill-pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.25); opacity: 0.7; } }
+@keyframes ill-scan { 0% { transform: translateY(0); } 50% { transform: translateY(120px); } 100% { transform: translateY(0); } }

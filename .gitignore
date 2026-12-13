@@ -1,0 +1,18 @@
+# secrets — never commit these
+.env
+.env.*
+!.env.example
+
+# local database (created when DATABASE_URL is empty)
+.data/
+
+# build output and dependencies
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+.vercel
+.DS_Store
+npm-debug.log*
