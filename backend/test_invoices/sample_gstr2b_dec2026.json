@@ -1,0 +1,261 @@
+{
+  "chksum": "sample",
+  "data": {
+    "gstin": "29AYPPP1234Q1ZL",
+    "rtnprd": "122026",
+    "version": "1.0",
+    "gendt": "14-01-2027",
+    "docdata": {
+      "b2b": [
+        {
+          "ctin": "29AAKFS4821M1ZM",
+          "trdnm": "Shree Balaji Distributors",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "SBD/2026/1187",
+              "typ": "R",
+              "dt": "02-12-2026",
+              "val": 67260.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18,
+                  "txval": 57000.0,
+                  "igst": 0,
+                  "cgst": 5130.0,
+                  "sgst": 5130.0,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "27AABCW7350R1ZL",
+          "trdnm": "Western Packaging Industries",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "WPI/24/0932",
+              "typ": "R",
+              "dt": "04-12-2026",
+              "val": 24119.2,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18,
+                  "txval": 20440.0,
+                  "igst": 3679.2,
+                  "cgst": 0,
+                  "sgst": 0,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29AFNPN2214K1Z6",
+          "trdnm": "Nandi Office Supplies",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "NOS-5521",
+              "typ": "R",
+              "dt": "05-12-2026",
+              "val": 13422.5,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18,
+                  "txval": 11375.0,
+                  "igst": 0,
+                  "cgst": 1023.75,
+                  "sgst": 1023.75,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29AAMFM5562H1ZT",
+          "trdnm": "Malnad Spices & Dry Fruits",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "MSD/26-27/0458",
+              "typ": "R",
+              "dt": "08-12-2026",
+              "val": 58569.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5,
+                  "txval": 55780.0,
+                  "igst": 0,
+                  "cgst": 1394.5,
+                  "sgst": 1394.5,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "24AACCT8841B1ZK",
+          "trdnm": "Tapti Textiles Pvt Ltd",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "TT/GJ/2026/03371",
+              "typ": "R",
+              "dt": "09-12-2026",
+              "val": 64680.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 5,
+                  "txval": 61600.0,
+                  "igst": 3080.0,
+                  "cgst": 0,
+                  "sgst": 0,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29ABHFH3390D1ZB",
+          "trdnm": "Hubballi Hardware Mart",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "HHM-7782",
+              "typ": "R",
+              "dt": "10-12-2026",
+              "val": 26314.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18,
+                  "txval": 22300.0,
+                  "igst": 0,
+                  "cgst": 2007.0,
+                  "sgst": 2007.0,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "33AAQFM7015P1ZR",
+          "trdnm": "Marina Stationery Co",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "MSC/0926",
+              "typ": "R",
+              "dt": "10-12-2026",
+              "val": 18113.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18,
+                  "txval": 15350.0,
+                  "igst": 2763.0,
+                  "cgst": 0,
+                  "sgst": 0,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ctin": "29AADFD6620L1Z9",
+          "trdnm": "Deccan Logistics",
+          "supfildt": "11-12-2026",
+          "supprd": "122026",
+          "inv": [
+            {
+              "inum": "DL/1123",
+              "typ": "R",
+              "dt": "11-12-2026",
+              "val": 9440.0,
+              "pos": "29",
+              "rev": "N",
+              "itcavl": "Y",
+              "rsn": "",
+              "diffprcnt": 1,
+              "srctyp": "",
+              "items": [
+                {
+                  "num": 1,
+                  "rt": 18,
+                  "txval": 8000.0,
+                  "igst": 0,
+                  "cgst": 720.0,
+                  "sgst": 720.0,
+                  "cess": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

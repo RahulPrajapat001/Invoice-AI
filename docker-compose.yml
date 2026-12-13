@@ -1,0 +1,23 @@
+# One command runs everything:   docker compose up --build
+# Then open http://localhost:3000
+services:
+  api:
+    build: ./backend
+    env_file: ./backend/.env
+    ports: ["8000:8000"]
+    volumes: ["./backend/storage:/app/storage"]
+
+  worker:
+    build: ./backend
+    env_file: ./backend/.env
+    command: ["python", "-m", "app.worker"]
+    volumes: ["./backend/storage:/app/storage"]
+    depends_on: [api]
+
+  web:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports: ["3000:3000"]
+    depends_on: [api]

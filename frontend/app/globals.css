@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background: #060a14;
+    color: #e7ecf8;
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: #5b8cff;
+    color: #060a14;
+  }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: #1c2742; border-radius: 10px; border: 2px solid #060a14; }
+  ::-webkit-scrollbar-track { background: transparent; }
+}
+
+@layer components {
+  /* Numbers line up in columns */
+  .num {
+    font-family: var(--font-geist-mono), ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+  .text-gradient {
+    @apply bg-brand-gradient bg-clip-text text-transparent;
+  }
+  /* Faint grid behind sections */
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(91, 140, 255, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(91, 140, 255, 0.06) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 50% 0%, black 30%, transparent 75%);
+  }
+  .glass {
+    @apply border border-white/[0.07] bg-surface/70 backdrop-blur-xl;
+  }
+  .card {
+    @apply rounded-lg border border-border bg-surface/80 shadow-card;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[12px] bg-primary px-4 py-2 text-sm font-semibold text-white shadow-glow transition-all hover:-translate-y-px hover:bg-[#6E9BFF] active:translate-y-0 disabled:opacity-40 disabled:hover:translate-y-0;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-[12px] border border-border-strong bg-surface/60 px-4 py-2 text-sm font-semibold text-fg transition-colors hover:border-primary/60 hover:bg-surface-2 disabled:opacity-40;
+  }
+  .field {
+    @apply w-full rounded-[9px] border border-border bg-bg-2 px-3 py-1.5 text-sm text-fg outline-none transition placeholder:text-fg-subtle focus:border-primary focus:ring-2 focus:ring-primary/20;
+  }
+  .label {
+    @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.1em] text-fg-subtle;
+  }
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary-soft/60 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-primary;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

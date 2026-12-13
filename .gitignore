@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # secrets — never commit these
 .env
 .env.*
@@ -16,3 +17,18 @@ next-env.d.ts
 .vercel
 .DS_Store
 npm-debug.log*
+=======
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/.env
+backend/storage/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+frontend/.env.local
+>>>>>>> fafba3d0d57053b843e0ece4f75dae2bb346818b
